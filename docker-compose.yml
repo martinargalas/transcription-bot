@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  meetingbot:
+    build: ./meetingbot
+    container_name: meetingbot
+    restart: unless-stopped
+    volumes:
+      # Docker sleduje pouze složku output
+      - ./output:/data/output
+    env_file:
+      - ../.env
