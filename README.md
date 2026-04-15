@@ -1,4 +1,4 @@
-# MeetingBot
+# Transcription bot
 
 Automated meeting transcription pipeline. Watches a folder for new recordings, transcribes them with WhisperX (speaker diarization included), summarizes the content and extracts action items using a local Ollama LLM, then syncs results to Notion.
 
